@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="g3" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1a2440"/>
+      <stop offset="100%" stop-color="#03060d"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g3)"/>
+  <g fill="none" stroke="#00f0ff" stroke-width="0.5" opacity="0.3">
+    <circle cx="300" cy="300" r=""/>
+    <circle cx="300" cy="300" r=""/>
+  </g>
+  <text x="300" y="290" font-family="Arial, sans-serif" font-size="42" fill="#00f0ff" text-anchor="middle" font-weight="700">NEESHU</text>
+  <text x="300" y="335" font-family="Arial, sans-serif" font-size="20" fill="#ff2bd6" text-anchor="middle" letter-spacing="6">PHOTO 3</text>
+  <text x="300" y="380" font-family="monospace" font-size="11" fill="#8aa0c2" text-anchor="middle" letter-spacing="3">REPLACE.WITH.REAL</text>
+</svg>
